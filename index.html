@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GitHub Repos Autocomplete</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Поиск репозиториев GitHub</h1>
+
+    <div class="search-container">
+      <input type="text" id="search-input" placeholder="Введите название репозитория..." />
+      <div id="autocomplete-list" class="autocomplete"></div>
+    </div>
+
+    <h2>Добавленные репозитории</h2>
+    <div id="repositories-list">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
